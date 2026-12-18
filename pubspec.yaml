@@ -1,0 +1,22 @@
+name: daily_kerja
+description: >-
+  Pure-Dart Indonesian worker-rights engine: severance under UU 27/2026
+  (with a diff against PP 35/2021), THR, overtime, BPJS contributions,
+  PKWT compensation and service-period arithmetic. Zero dependencies.
+version: 0.1.0
+homepage: https://github.com/junanda24/daily-kerja
+repository: https://github.com/junanda24/daily-kerja
+issue_tracker: https://github.com/junanda24/daily-kerja/issues
+topics:
+  - indonesia
+  - payroll
+  - severance
+  - bpjs
+  - hr
+
+environment:
+  sdk: ^3.0.0
+
+dev_dependencies:
+  lints: ^5.0.0
+  test: ^1.25.0

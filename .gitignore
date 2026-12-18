@@ -1,0 +1,6 @@
+.dart_tool/
+build/
+.env*
+*.pem
+*.key
+credentials*
